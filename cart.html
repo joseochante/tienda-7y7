@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda 7y7 - Carrito</title>
+    <link rel="stylesheet" href="styles/styles.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <h1 class="logo">Tienda 7y7</h1>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="products.html">Productos</a></li>
+                    <li><a href="cart.html" class="active">Carrito <span id="contador-carrito"></span></a></li>
+                    <li><a href="informacion.html">Información</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero hero-small">
+            <h2>Tu Carrito</h2>
+            <p>Revisa tus productos seleccionados</p>
+        </section>
+
+        <section class="carrito-contenido">
+            <div class="carrito-header">
+                <span>Producto</span>
+                <span>Precio</span>
+                <span>Cantidad</span>
+                <span>Subtotal</span>
+                <span></span>
+            </div>
+
+            <div id="lista-carrito">
+                <!-- Los productos se cargan dinámicamente con JavaScript -->
+            </div>
+
+            <div class="carrito-footer">
+                <button class="btn btn-vaciar" onclick="vaciarCarrito()">Vaciar Carrito</button>
+                <div class="carrito-total">
+                    <span>Total:</span>
+                    <span id="total-carrito">S/ 0.00</span>
+                </div>
+            </div>
+
+            <div class="carrito-acciones">
+                <a href="products.html" class="btn">Seguir Comprando</a>
+            </div>
+        </section>
+
+        <section class="formulario-compra">
+            <h2>Datos de Envío</h2>
+            <form id="form-compra">
+                <div class="form-grupo">
+                    <label for="nombre">Nombre completo</label>
+                    <input type="text" id="nombre" name="nombre" required placeholder="Ingresa tu nombre">
+                </div>
+                <div class="form-grupo">
+                    <label for="telefono">Teléfono</label>
+                    <input type="tel" id="telefono" name="telefono" required placeholder="Ej: 987654321">
+                </div>
+                <div class="form-grupo">
+                    <label for="direccion">Dirección</label>
+                    <input type="text" id="direccion" name="direccion" required placeholder="Ingresa tu dirección de envío">
+                </div>
+                <div class="form-grupo">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required placeholder="ejemplo@correo.com">
+                </div>
+                <button type="submit" class="btn btn-comprar">Finalizar Compra</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Tienda 7y7. Todos los derechos reservados. Created by Jose Ochante</p>
+    </footer>
+
+    <script src="js/cart.js"></script>
+</body>
+</html>

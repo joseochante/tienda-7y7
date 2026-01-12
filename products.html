@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda 7y7 - Productos</title>
+    <link rel="stylesheet" href="styles/styles.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <h1 class="logo">Tienda 7y7</h1>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="products.html" class="active">Productos</a></li>
+                    <li><a href="cart.html">Carrito</a></li>
+                    <li><a href="informacion.html">Información</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero hero-small">
+            <h2>Nuestros Productos</h2>
+            <p>Encuentra todo lo que necesitas</p>
+        </section>
+
+        <section class="todos-productos">
+            <h2>Todos los Productos</h2>
+            <div class="productos-grid">
+                <!-- Productos Destacados (los 3 más baratos) -->
+                <article class="producto-card destacado">
+                    <span class="etiqueta-destacado">Destacado</span>
+                    <img src="imagenes/productos/CableRomay6a_3soles.jpeg" alt="Cable Romay 6A" class="producto-imagen">
+                    <h3>Cable Romay 6A</h3>
+                    <p class="precio">S/ 3.00</p>
+                    <button class="btn" onclick="agregarAlCarrito('Cable Romay 6A', 3, 'CableRomay6a_3soles.jpeg')">Agregar al carrito</button>
+                </article>
+                <article class="producto-card destacado">
+                    <span class="etiqueta-destacado">Destacado</span>
+                    <img src="imagenes/productos/Maus_10soles.jpeg" alt="Maus" class="producto-imagen">
+                    <h3>Maus</h3>
+                    <p class="precio">S/ 10.00</p>
+                    <button class="btn" onclick="agregarAlCarrito('Maus', 10, 'Maus_10soles.jpeg')">Agregar al carrito</button>
+                </article>
+                <article class="producto-card destacado">
+                    <span class="etiqueta-destacado">Destacado</span>
+                    <img src="imagenes/productos/SmartwachtUltra3_20soles.jpeg" alt="Smartwatch Ultra 3" class="producto-imagen">
+                    <h3>Smartwatch Ultra 3</h3>
+                    <p class="precio">S/ 20.00</p>
+                    <button class="btn" onclick="agregarAlCarrito('Smartwatch Ultra 3', 20, 'SmartwachtUltra3_20soles.jpeg')">Agregar al carrito</button>
+                </article>
+
+                <!-- Otros productos -->
+                <article class="producto-card">
+                    <img src="imagenes/productos/PowerBankSolar_35soles.jpeg" alt="Power Bank Solar" class="producto-imagen">
+                    <h3>Power Bank Solar</h3>
+                    <p class="precio">S/ 35.00</p>
+                    <button class="btn" onclick="agregarAlCarrito('Power Bank Solar', 35, 'PowerBankSolar_35soles.jpeg')">Agregar al carrito</button>
+                </article>
+                <article class="producto-card">
+                    <img src="imagenes/productos/SuperBuds1_36soles.jpeg" alt="Super Buds 1" class="producto-imagen">
+                    <h3>Super Buds 1</h3>
+                    <p class="precio">S/ 36.00</p>
+                    <button class="btn" onclick="agregarAlCarrito('Super Buds 1', 36, 'SuperBuds1_36soles.jpeg')">Agregar al carrito</button>
+                </article>
+                <article class="producto-card">
+                    <img src="imagenes/productos/PowerBankSolar_45soles.jpeg" alt="Power Bank Solar Pro" class="producto-imagen">
+                    <h3>Power Bank Solar Pro</h3>
+                    <p class="precio">S/ 45.00</p>
+                    <button class="btn" onclick="agregarAlCarrito('Power Bank Solar Pro', 45, 'PowerBankSolar_45soles.jpeg')">Agregar al carrito</button>
+                </article>
+                <article class="producto-card">
+                    <img src="imagenes/productos/PowerBank_50soles.jpeg" alt="Power Bank" class="producto-imagen">
+                    <h3>Power Bank</h3>
+                    <p class="precio">S/ 50.00</p>
+                    <button class="btn" onclick="agregarAlCarrito('Power Bank', 50, 'PowerBank_50soles.jpeg')">Agregar al carrito</button>
+                </article>
+                <article class="producto-card">
+                    <img src="imagenes/productos/PowerBank_65soles.jpeg" alt="Power Bank Pro" class="producto-imagen">
+                    <h3>Power Bank Pro</h3>
+                    <p class="precio">S/ 65.00</p>
+                    <button class="btn" onclick="agregarAlCarrito('Power Bank Pro', 65, 'PowerBank_65soles.jpeg')">Agregar al carrito</button>
+                </article>
+            </div>
+
+            <div class="ver-carrito-container">
+                <a href="cart.html" class="btn btn-ver-carrito">Ver Carrito <span id="contador-carrito"></span></a>
+                <h2>*Funciona con  "Live Server"</h2>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Tienda 7y7. Todos los derechos reservados. Created by Jose Ochante</p>
+    </footer>
+    <script src="js/cart.js"></script>
+</body>
+</html>
